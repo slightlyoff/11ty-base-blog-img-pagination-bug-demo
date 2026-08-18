@@ -4,6 +4,17 @@ description: This is a post on My Blog about win-win survival strategies.
 date: 2018-08-24
 tags: ["second tag", "posts with two tags"]
 ---
+
+{# <img src="./fourthpost/kittens-unsplash.jpg" alt="..."> #}
+
+<img src="./kittens.jpg" alt="...">
+
+[some kittens](https://unsplash.com/photos/four-assorted-color-tabby-kittens-on-brown-basket-YCPkW_r_6uA)
+
+<img src="./fourthpost/possum.png" alt="...">
+
+<hr>
+
 Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.
 
 ## Code
